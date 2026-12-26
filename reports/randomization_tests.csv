@@ -1,0 +1,3 @@
+test,statistic,p_value,result
+Sample Ratio Mismatch,0.9146666666666666,0.33887923920748797,No significant imbalance
+City Distribution,2.4061572696258606,0.4924894781041237,No significant imbalance

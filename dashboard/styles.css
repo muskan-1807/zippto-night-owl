@@ -1,0 +1,303 @@
+/* ========================================
+   ZIPPTO NIGHT OWL — DESIGN SYSTEM
+   ======================================== */
+
+:root {
+    --background: #090E1A;
+    --surface: #121B2B;
+    --border: #263143;
+    --accent: #D8FA57;
+    --positive: #5EEAD4;
+    --negative: #FB7185;
+    --text: #F1F5F9;
+    --muted: #94A3B8;
+}
+
+/* Main application */
+
+.stApp {
+    background-color: var(--background);
+    color: var(--text);
+}
+
+.block-container {
+    max-width: 1600px;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background-color: #0D1422;
+    border-right: 1px solid var(--border);
+}
+
+/* Typography */
+
+h1, h2, h3 {
+    color: var(--text);
+    font-weight: 700;
+    letter-spacing: -0.6px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Brand identity */
+
+.brand-logo {
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: -2px;
+    color: var(--accent);
+    margin-bottom: 0;
+}
+
+.brand-subtitle {
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Hero section */
+
+.hero-section {
+    background: linear-gradient(
+        115deg,
+        #182633 0%,
+        #121B2B 55%,
+        #101720 100%
+    );
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 30px;
+    margin-bottom: 24px;
+}
+
+.hero-eyebrow {
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero-title {
+    color: var(--text);
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+.hero-description {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Custom KPI cards */
+
+.kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+    min-height: 145px;
+    height: 100%;
+    transition: border-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.kpi-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+}
+
+.kpi-label {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.kpi-value {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-top: 12px;
+    margin-bottom: 8px;
+    font-variant-numeric: tabular-nums;
+}
+
+.kpi-caption {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Section headings */
+
+.section-title {
+    color: var(--text);
+    font-size: 21px;
+    font-weight: 700;
+    margin-top: 24px;
+    margin-bottom: 4px;
+}
+
+.section-subtitle {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+/* Business insight cards */
+
+.insight-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 12px;
+}
+
+.insight-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+}
+
+.insight-text {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+/* Native Streamlit metric cards */
+
+[data-testid="stMetric"] {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    padding: 18px;
+    border-radius: 14px;
+}
+
+/* Buttons */
+
+.stButton > button,
+.stDownloadButton > button {
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+/* Tabs */
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 18px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    font-weight: 600;
+    padding: 12px 6px;
+}
+
+/* Data tables */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Horizontal dividers */
+
+hr {
+    border-color: var(--border);
+}
+
+/* Footer */
+
+.dashboard-footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    padding-top: 25px;
+    padding-bottom: 10px;
+    border-top: 1px solid var(--border);
+    margin-top: 35px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .hero-title {
+        font-size: 26px;
+    }
+
+    .kpi-value {
+        font-size: 24px;
+    }
+
+    .hero-section {
+        padding: 20px;
+    }
+}
+/* Improve filter tag contrast */
+
+[data-baseweb="tag"] {
+    background-color: #D8FA57 !important;
+    color: #090E1A !important;
+}
+
+[data-baseweb="tag"] span {
+    color: #090E1A !important;
+}
+
+[data-baseweb="tag"] svg {
+    color: #090E1A !important;
+}
+
+/* Compact KPI cards */
+
+.kpi-card {
+    min-height: 125px;
+    padding: 18px;
+}
+
+.kpi-value {
+    margin-top: 8px;
+    margin-bottom: 6px;
+}
+
+/* Chart containers */
+
+[data-testid="stPlotlyChart"] {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+}
+[data-baseweb="tag"] *, [data-baseweb="tag"] { color: #090E1A !important; }

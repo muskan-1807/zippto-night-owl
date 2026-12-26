@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+plotly
+duckdb
+pyarrow
+scipy
+statsmodels
+scikit-learn
+groq
+python-dotenv
+sqlglot

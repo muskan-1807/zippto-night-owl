@@ -1,0 +1,34 @@
+# API keys and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dashboard backups
+dashboard_backup/
+dashboard_before_copilot/
+dashboard.zip
+
+# Local database
+*.duckdb
+*.duckdb.wal
+
+# Raw datasets
+data/raw/
+
+# System files
+.DS_Store
+Thumbs.db
+
+data/cleaned/orders_cleaned.csv
+
+data/cleaned/

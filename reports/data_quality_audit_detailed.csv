@@ -1,0 +1,13 @@
+issue,rows_affected,before,after,fix,measurement,status
+Inconsistent city names,102359,13,4,Mapped aliases to canonical names,distinct city labels,Resolved
+Mixed UTC and IST timestamps,102224,102224,0,Converted UTC to IST; verified retained timestamps,unconverted UTC rows,Resolved
+Exact duplicate records,1133,1133,0,Included in order-ID deduplication; not an additional removal,rows,Resolved
+Additional repeated order IDs,2569,2569,0,Included in order-ID deduplication after accounting for exact duplicates,rows,Resolved
+Duplicate order records (total),3702,340249,336547,Retained first record per order ID,dataset rows,Resolved
+Test orders,900,917,0,17 raw test rows already removed during deduplication; excluded remaining test orders,test rows,Resolved
+Separate negative refund rows,10005,10005,0,Linked refunds to original delivered orders,unreconciled refund records,Resolved
+Cancelled orders,8661,8661,0,Excluded cancelled transactions,rows,Resolved
+Refund transaction rows,10005,10005,0,Removed separate rows after preserving refund amounts,rows,Resolved
+Non-delivered transaction rows (total),18666,335647,316981,Excluded cancelled and reconciled refund rows,dataset rows,Resolved
+Missing promo codes,280899,280899,259991,Preserved missing values; no promo code imputation,missing values,Retained / documented
+Missing delivery duration,18921,18921,0,Missing durations occur on cancelled/refunded rows; excluded from delivered analysis,rows,Resolved

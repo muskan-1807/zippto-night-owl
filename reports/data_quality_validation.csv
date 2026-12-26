@@ -1,0 +1,29 @@
+check,failures,status
+Clean order ID uniqueness,0,PASS
+Clean order ID not null,0,PASS
+Only delivered orders,0,PASS
+No test orders,0,PASS
+No missing required fields,0,PASS
+No negative gross GMV,0,PASS
+No negative net GMV,0,PASS
+Valid delivery duration,0,PASS
+Valid promised duration,0,PASS
+Net GMV identity,0,PASS
+Refund amount preserved,0,PASS
+Row reconciliation,0,PASS
+Delivered order ID reconciliation,0,PASS
+customers duplicate keys,0,PASS
+customers missing values,0,PASS
+Orders unmatched to customers,0,PASS
+stores duplicate keys,0,PASS
+stores missing values,0,PASS
+Orders unmatched to stores,0,PASS
+riders duplicate keys,0,PASS
+riders missing values,0,PASS
+Orders unmatched to riders,0,PASS
+experiment_assignment duplicate keys,0,PASS
+experiment_assignment missing values,0,PASS
+Orders unmatched to experiment_assignment,0,PASS
+Customers without assignment,0,PASS
+Assignments without customer,0,PASS
+Invalid experiment group,0,PASS

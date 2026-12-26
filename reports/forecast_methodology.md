@@ -1,0 +1,5 @@
+# Four-week forecast
+
+Forecast origin: end of launch week 8 (22 November 2026). City-level models selected by lowest MAE over four expanding-window one-week-ahead backtests (weeks 5–8). Models: last observation, trailing three-week mean, linear trend. Multi-week naive and moving-average forecasts hold the final level constant. Financial projections use observed eight-week city-level AOV and variable contribution per order, plus mean weekly fixed store costs from the full store-night ledger. Pricing, mix, costs and store coverage are assumed unchanged. Gross GMV is before refunds; contribution uses the official cost definition.
+
+Approximate nominal 95% order prediction ranges use the four backtest residuals' RMSE, a t multiplier with three degrees of freedom and square-root horizon scaling. These are heuristic uncertainty ranges, not validated 95% coverage; model selection and limited history make them especially uncertain. No aggregate interval is claimed because city forecast errors may be correlated. No actual post-week-8 data used. Forecast is conditional on continuing the historical operating model, not the proposed policy change.

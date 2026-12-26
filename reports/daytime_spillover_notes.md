@@ -1,0 +1,3 @@
+# Daytime spillover analysis
+
+Both periods span eight weeks. All assigned customers, including zero-order customers, are included. GMV is gross before refunds. Night-user status is defined using post-launch behavior, so segment differences are descriptive and subject to selection bias. Randomized comparisons estimate the intention-to-treat effect of the fee-waiver assignment, not the causal effect of launching night service or of actually using it. Welch confidence intervals are pointwise 95%; Holm adjustment covers the four experiment comparisons. No post-waiver observations are available to establish lasting habit.

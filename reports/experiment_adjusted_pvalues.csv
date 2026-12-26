@@ -1,0 +1,12 @@
+metric,p_value,adjusted_p_value,significant_after_correction
+Night conversion rate,0.3772780318304536,0.8255100917708289,False
+Night orders per assigned user,1.6609750493178335e-10,1.1626825345224835e-09,True
+Users with 2+ night orders,0.00038794928531031173,0.001551797141241247,True
+Night GMV per assigned user,3.4732845146971745e-10,2.083970708818305e-09,True
+Night variable CM per assigned user,5.502783936402815e-48,4.402227149122252e-47,True
+Night allocated CM per assigned user,4.880992627371461e-174,4.392893364634315e-173,True
+Day orders per assigned user,0.2751700305902763,0.8255100917708289,False
+Total post-launch CM per assigned user,8.427710265103775e-06,4.213855132551888e-05,True
+Night AOV,0.7146313667841828,0.8255100917708289,False
+Variable CM per night order,0.0,0.0,True
+Allocated CM per night order,2.3666477320943695e-193,2.3666477320943695e-192,True
